@@ -150,23 +150,19 @@ img {
 }
 
 .app-store-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.85rem 1.9rem;
-  border-radius: 999px;
-  background: var(--cyan);
-  color: var(--bg);
-  font-size: 1rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  box-shadow: 0 12px 30px rgba(0, 217, 242, 0.22);
+  display: inline-block;
+  border-radius: 0.6rem;
+}
+
+.app-store-link img {
+  width: 180px;
+  height: auto;
 }
 
 .app-store-link:hover,
 .app-store-link:focus-visible {
-  background: #4ce6f7;
   text-decoration: none;
+  opacity: 0.85;
 }
 
 .hero__note {

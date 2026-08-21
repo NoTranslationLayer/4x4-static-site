@@ -33,4 +33,4 @@ Screenshots in `assets/img/` come from the 6.9" iPhone simulator captures used f
 
 ## App Store
 
-The app is live at <https://apps.apple.com/us/app/norwegian-4x4-timer/id6793446428>, linked from the hero call to action on `index.html`.
+The app is live at <https://apps.apple.com/us/app/norwegian-4x4-timer/id6793446428>, linked from the hero call to action on `index.html`. `assets/img/app-store-badge.png` is Apple's standard download badge, copied from the main NTL site.
