@@ -165,12 +165,6 @@ img {
   opacity: 0.85;
 }
 
-.hero__note {
-  margin: 0.9rem 0 0;
-  color: var(--text-muted);
-  font-size: 0.9rem;
-}
-
 /* Screenshots */
 
 .screenshots {
