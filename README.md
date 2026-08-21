@@ -31,4 +31,6 @@ All links are relative, so the site works both at the default project URL (`http
 
 Screenshots in `assets/img/` come from the 6.9" iPhone simulator captures used for the App Store listing. `app-icon.png` is the 1024×1024 app icon.
 
-Swap the "Coming soon to the App Store" placeholder in `index.html` for the real App Store badge and link once the app is live.
+## App Store
+
+The app is live at <https://apps.apple.com/us/app/norwegian-4x4-timer/id6793446428>, linked from the hero call to action on `index.html`. `assets/img/app-store-badge.png` is Apple's standard download badge, copied from the main NTL site.
